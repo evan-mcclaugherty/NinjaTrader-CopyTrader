@@ -134,6 +134,11 @@ What made that work:
 - **Firm help-center text.** The firms' rules are restated in the project's own words. The current rules are on the firms' own help centers ([Take Profit Trader](https://takeprofittraderhelp.zendesk.com/hc/en-us), [Tradeify](https://help.tradeify.co)).
 - **NinjaTrader itself, and market data.**
 
+## Related repositories
+
+- **[NinjaTrader-Indicators](https://github.com/evan-mcclaugherty/NinjaTrader-Indicators)**: the chart indicators used alongside the copier, including the volume-weighted regression bands.
+- **[PriceActionBarReader](https://github.com/evan-mcclaugherty/PriceActionBarReader)**: a price-action bar-reading indicator and a Python backtester.
+
 ## License
 
 Copyright © 2026 Evan McClaugherty. All rights reserved; published for viewing only. See [LICENSE](LICENSE).
