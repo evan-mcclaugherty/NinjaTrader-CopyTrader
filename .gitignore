@@ -1,0 +1,27 @@
+# The engine's runtime folder (Documents\NinjaTrader 8\EvansCopyTrader\) holds real account ids,
+# balances and trade logs. None of it belongs here, wherever a copy lands.
+/EvansCopyTrader/
+/log/
+/logs/
+/selftest/
+/executions/
+settings*.txt
+state*.txt
+firms.txt
+ui.txt
+*.bak
+/rollback-*/
+
+# NinjaTrader databases, exports and fills
+*.sqlite
+*.sqlite3
+*.csv
+*.ntd
+
+# Build output and editor files (NinjaTrader compiles NinjaScript itself; nothing is built here)
+/bin/
+/obj/
+.vs/
+.vscode/
+*.user
+*.suo
